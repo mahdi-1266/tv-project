@@ -1,0 +1,357 @@
+*{
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box !important;
+   font-family: sans-serif;
+}
+
+.container{
+   width: 90%;
+   height: 100vh;
+   margin: auto;
+   margin-top: 30px;
+   position: relative;
+}
+
+.container .tv-box{
+   position: absolute;
+   top: 50%;
+   left: 5%;
+   transform: translate(0%, -50%);
+   width: 60%;
+   height: 400px;
+   background-color: black;
+   border-radius: 5px;
+   padding: 20px;
+}
+.dot{
+   width: 20px;
+   height: 10px;
+   background-color: red;
+   box-shadow: 0 0 10px red;
+   display: block;
+   position: absolute;
+   right: 5%;
+   bottom: 1.5%;
+   border-radius: 5px;
+}
+.tv{
+   width: 100%;
+   height: 98%;
+   background-color: transparent;
+   box-shadow: 0 0 10px white;
+   border-radius: 5px;
+   position: relative;
+}
+
+.tv-name{
+   position: absolute;
+   top: 100%;
+   left: 50%;
+   transform: translate(-50%, 0);
+   background-color: black;
+   color: white;
+   padding: 10px 20px;
+   border-radius: 0 0 4px 4px;
+}
+
+.companyName{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: white;
+   font-size: 35px;
+   letter-spacing: 5px;
+   transition: all 0.4s;
+   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   display: none;
+   animation: changeColor 3s linear infinite;
+}
+@keyframes changeColor{
+   0%{color: white;}
+   20%{color: red;}
+   40%{color: green;}
+   60%{color: gold;}
+   80%{color: hotpink;}
+   100%{color: white;}
+}
+
+.text-animation{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: transparent;
+   -webkit-text-stroke: 1px white;
+   background-image: linear-gradient(#fff, #fff);
+   background-repeat: no-repeat;
+   -webkit-background-clip: text;
+   background-position: -310px 0;
+   animation: change 2s linear 5 alternate;
+   display: none;
+}
+@keyframes change{
+   100%{background-position: 0 0;}
+}
+
+/* reomte */
+.reomte{
+   width: 16%;
+   height: 600px;
+   background-color: black;
+   position: absolute;
+   right: 15%;
+   top: 5%;
+   border-radius: 10px;
+   padding: 10px;
+}
+
+.reomte .remote-buttons-box{
+   width: 100%;
+   height: 100%;
+}
+
+.header-buttons{
+   width: 100%;
+   display: flex;
+   justify-content: space-around;
+   position: relative;
+   bottom: 1%;
+}
+
+.header-buttons button{
+   width: 30px;
+   height: 30px;
+   margin: 10px 0;
+   background-color: red;
+   color: white;
+   border: 0;
+   border-radius: 50px;
+   cursor: pointer;
+}
+
+.brand-buttons{
+   width: 100%;
+   height: 50px;
+   padding: 0 10px;
+   display: grid;
+   grid-template-columns: repeat(4, 30px);
+   gap: 10px;
+}
+.brand-buttons button{
+   width: 30px;
+   height: 20px;
+   font-size: 10px;
+   cursor: pointer;
+   background-color: black;
+   color: white;
+   border: 1px solid white;
+   border-radius: 3px;
+}
+
+.circle-buttons{
+   width: 120px;
+   height: 120px;
+   background-color: black;
+   box-shadow: 0 0 10px #fff;
+   margin: 10px auto;
+   border-radius: 50%;
+   position: relative;
+   top: 2%;
+}
+
+.circle-buttons .ok{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   padding: 10px;
+   border-radius: 50px;
+   border: 1px solid white;
+   background-color: black;
+   color: white;
+   cursor: pointer;
+}
+.arrow-btn{
+   position: absolute;
+   border: 1px solid white;
+   background-color: black;
+   color: white;
+   padding: 3px;
+   border-radius: 10px;
+   cursor: pointer;
+}
+
+.arrow-right{
+   right: 0;
+   top: 50%;
+   right: 5%;
+   transform: translate(-20%, -50%);
+   height: 50px;
+}
+.arrow-left{
+   left: 5%;
+   top: 50%;
+   transform: translate(20%, -50%);
+   height: 50px;
+}
+.arrow-up{
+   top: 0;
+   width: 50px;
+   left: 50%;
+   transform: translate(-50%, 30%);
+}
+.arrow-down{
+   bottom: 0;
+   width: 50px;
+   left: 50%;
+   transform: translate(-50%, -30%);
+}
+
+.change-button{
+   width: 100%;
+   height: auto;
+   position: relative;
+   top: 3%;
+   display: grid;
+   grid-template-columns: repeat(2, 50px);
+   gap: 35px;
+   padding: 0 20px;
+}
+
+.change-button > div{
+   background-color: black;
+   color: white;
+   border: 1px solid white;
+   border-radius: 15px;
+    display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   line-height: 3;
+}
+.volume i, p, .channel p, i{
+   font-size: 14px;
+   cursor: pointer;
+}
+
+.channel i{
+   margin-top: 10px;
+   padding: 5px;
+}
+
+.number-buttons{
+   width: 100%;
+   height: 35%;
+   position: relative;
+   top: 5%;
+}
+
+.numbers{
+   display: grid;
+   grid-template-columns: repeat(3, 40px);
+   gap: 5px 22px;
+}
+.numbers button{
+   width: 50px;
+   height: 30px;
+   border: 1px solid white;
+   cursor: pointer;
+   font-size: 18px;
+   background-color: black;
+   color: white;
+}
+
+.empty-btn{
+   width: 100%;
+   height: 30px;
+   margin-top: 5%;
+   display: flex;
+   justify-content: space-between;
+}
+.empty-btn button{
+   width: 35px;
+   height: 20px;
+   border: none;
+   border-radius: 5px;
+}
+
+.video{
+   width: 100%;
+   height: 100%;
+   border-radius: 5px;
+   display: none;
+}
+
+#channel-info{
+   position: absolute;
+   top: 5%;
+   left: 5%;
+   padding: 10px 20px;
+   background-color: #aaa;
+   border-radius: 5px;
+   color: white !important;
+   font-size: 18px;
+   border: 3px solid #eee;
+   /* display: none; */
+}
+
+.channel-name{
+   font-size: 18px !important;
+}
+
+.channel-box{
+   width: 40%;
+   height: 100%;
+   background-color: #aaa;
+   border: 5px solid #eee;
+   border-radius: 5px;
+   overflow-y: scroll;
+   position: absolute;
+   top: 0;
+   right: 0;
+   display: none;
+}
+.show{
+   display: block;
+}
+
+.channel-detail{
+   width: 100%;
+   height: 10%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 1px solid #eee;
+   padding: 0 15px;
+   margin-top: 3px;
+   cursor: pointer;
+   transition: 0.3s all;
+}
+.channel-detail:hover{
+   background-color: blue;
+   color: white;
+}
+.channel-detail p{
+   font-size: 16px !important;
+}
+.channel-detail:first-child{margin-top: 0;}
+.channel-detail:last-child{border-bottom: 0;}
+.channel-detail p{font-size: 20px;}
+
+button:active, i:active{
+   transition: all 0.3s;
+   transform: scale(0.90) !important;
+}
+
+/* کلاس های جدا برای اضافه کردن در جاوااسکریپت */
+.green-dot{background-color: green; box-shadow: 0 0 10px green;}
+.red-dot{background-color: red; box-shadow: 0 0 10px red;}
+.television{background-color: darkblue;}
+.show-company-name{display: block;}
+.animated-text{display: block;}
+.play-vidoe{display: block;}
+.channel-number{display: block;}
+.show-channel-popup{display: block;}
+.hidden{display: none;}
